@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Spring Boot projects and improving my backend development skills<br><br>👯 I’m looking to collaborate on Java, Spring Boot, and Full-Stack Web Development projects<br><br>🤝 I’m looking for help with System Design, Spring Security, and scalable backend architectures<br><br>🌱 I’m currently learning Spring Boot, Spring Data JPA, REST APIs, and Data Structures & Algorithms<br><br>💬 Ask me about Java, Spring Boot, JDBC, Servlets, MySQL, HTML, CSS, and JavaScript<br><br>⚡ Fun fact: I built a Job Application Tracker from frontend to database and learned more from debugging real bugs than from tutorials
+🔭 I’m currently working on Spring Boot projects and improving my backend development skills<br><br>👯 I’m looking to collaborate on Java, Spring Boot, and Full-Stack Web Development projects<br><br>🤝 I’m looking for help with System Design, Spring Security, and scalable backend architectures<br><br>🌱 Currently deepening my knowledge of Spring Security, JWT Authentication, Testing, and System Design<br><br>💬 Ask me about Java, Spring Boot, JDBC, Servlets, MySQL, HTML, CSS, and JavaScript<br><br>⚡ Fun fact: I built a Job Application Tracker from frontend to database and learned more from debugging real bugs than from tutorials
 
 
 ## 🌐 Socials:
