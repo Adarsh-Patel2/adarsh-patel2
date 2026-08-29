@@ -1,12 +1,63 @@
-# 💫 About Me:
-🔭 I’m currently working on Spring Boot projects and improving my backend development skills<br><br>👯 I’m looking to collaborate on Java, Spring Boot, and Full-Stack Web Development projects<br><br>🤝 I’m looking for help with System Design, Spring Security, and scalable backend architectures<br><br>🌱 Currently deepening my knowledge of Spring Security, JWT Authentication, Testing, and System Design<br><br>💬 Ask me about Java, Spring Boot, JDBC, Servlets, MySQL, HTML, CSS, and JavaScript<br><br>⚡ Fun fact: I built a Job Application Tracker from frontend to database and learned more from debugging real bugs than from tutorials
+# 👋 Hey, I'm Adarsh Patel
+
+### Software Engineer | Backend & AI
+
+I’m a Software Engineer focused on building **backend systems, AI-powered applications, and developer tools**.
+
+I have ~1 year of hands-on software engineering experience through internships and enjoy learning by building, debugging, and shipping real projects.
+
+---
+
+## 🚀 What I'm Working On
+
+- 🔧 Building backend applications with **Java & Spring Boot**
+- 🤖 Exploring **LLMs, AI Agents, RAG, and AI-powered developer tools**
+- 🔐 Working on **AI-agent security and reliability**
+- 🧠 Strengthening my foundations in **DSA, System Design, Multithreading, DBMS, OS, and Computer Networks**
+- ⚡ Building projects focused on **performance, scalability, and practical engineering**
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Backend
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge)
+![JDBC](https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge)
+
+### AI / GenAI
+
+![LLM](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-FF6F00?style=for-the-badge)
+
+### Databases & Tools
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adarsh-patel-972258283/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adarshpatel557@gmail.com) 
+## 🧠 Currently Learning
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-
-
+```text
+DSA
+System Design
+Multithreading & Concurrency
+Spring Boot
+Spring Security
+Distributed Systems
+LLMs & AI Agents
+RAG & AI Evaluation
