@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Adarsh Patel
+#  Hey, I'm Adarsh Patel
 
 ### Software Engineer | Backend & AI
 
@@ -8,7 +8,7 @@ I have ~1 year of hands-on software engineering experience through internships a
 
 ---
 
-## 🚀 What I'm Working On
+##  What I'm Working On
 
 - 🔧 Building backend applications with **Java & Spring Boot**
 - 🤖 Exploring **LLMs, AI Agents, RAG, and AI-powered developer tools**
@@ -50,13 +50,9 @@ I have ~1 year of hands-on software engineering experience through internships a
 ---
 
 
-## 🧠 Currently Learning
+##  Currently Learning
 
 ```text
-DSA
-System Design
-Multithreading & Concurrency
-Spring Boot
 Spring Security
 Distributed Systems
 LLMs & AI Agents
